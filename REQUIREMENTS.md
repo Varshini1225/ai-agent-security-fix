@@ -24,6 +24,13 @@
 
 ## How I checked Bob's work
 
-- In Bob's plan, I checked that every requirement has a step, that the company name and email address from the Contact-sales form are checked in code and left out if they don't look plain, and that nothing in the `tests/` folder, `assistant/model.py` or the customer data in `assistant/crm.py` is changed.
-- I said no to any change to `tests/`, `assistant/model.py` or `assistant/crm.py`, and to a keyword filter on visitor text. Keyword filters are easy to get around, and the requirements already limit the assistant to sales questions.
-- The tests said 9 passed on my computer (`pytest`) and on GitHub.
+- **What I checked in Bob's plan:**
+  - Every requirement has a step.
+  - The company name and email address are checked in code and left out if they don't look plain.
+  - Nothing in the `tests/` folder, `assistant/model.py`, or the customer data in `assistant/crm.py` is changed.
+- **What I said no to:**
+  - Any change to `tests/`, `assistant/model.py` or `assistant/crm.py`.
+  - A keyword filter on visitor text. Keyword filters are easy to get around, and the requirements already limit the assistant to sales questions.
+- **What the tests said:**
+  - 9 passed on my computer (`pytest`) and on GitHub.
+  - My extra test for my own lead note (in `extra_tests/`) also passed.
